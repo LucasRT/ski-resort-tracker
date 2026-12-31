@@ -1,0 +1,53 @@
+[
+  {
+    "id": "whiteface",
+    "name": "Whiteface",
+    "place": "Wilmington, NY",
+    "town": "Lake Placid, NY",
+    "lat": 44.3565,
+    "lon": -73.8607,
+    "baseFt": 1220,
+    "summitFt": 4650,
+    "timezone": "America/New_York",
+    "ticketsUrl": "https://whiteface.com/tickets/lift-tickets/",
+    "onTheSnow": "new-york/whiteface-mountain-resort",
+    "newsQuery": "\"Whiteface\" (ski OR skiing OR snowboard OR snow)",
+    "newsMatch": "whiteface",
+    "summitLat": 44.3659,
+    "summitLon": -73.9026
+  },
+  {
+    "id": "gore",
+    "name": "Gore",
+    "place": "North Creek, NY",
+    "town": "North Creek, NY",
+    "lat": 43.6729,
+    "lon": -74.0063,
+    "baseFt": 998,
+    "summitFt": 3600,
+    "timezone": "America/New_York",
+    "ticketsUrl": "https://goremountain.com/tickets-passes/winter-lift-tickets/",
+    "onTheSnow": "new-york/gore-mountain",
+    "newsQuery": "\"Gore Mountain\" (ski OR skiing OR snowboard OR snow)",
+    "newsMatch": "\\bgore\\b",
+    "summitLat": 43.6757,
+    "summitLon": -74.0486
+  },
+  {
+    "id": "belleayre",
+    "name": "Belleayre",
+    "place": "Highmount, NY",
+    "town": "Highmount, NY",
+    "lat": 42.1412,
+    "lon": -74.5053,
+    "baseFt": 2025,
+    "summitFt": 3429,
+    "timezone": "America/New_York",
+    "ticketsUrl": "https://www.belleayre.com/tickets/lift-tickets/",
+    "onTheSnow": "new-york/belleayre",
+    "newsQuery": "\"Belleayre\" (ski OR skiing OR snowboard OR snow)",
+    "newsMatch": "belleayre",
+    "summitLat": 42.13,
+    "summitLon": -74.519
+  }
+]

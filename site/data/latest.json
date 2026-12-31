@@ -1,0 +1,1192 @@
+{
+ "generatedAt": "2026-12-31T20:11:38.216Z",
+ "mountains": [
+  {
+   "id": "whiteface",
+   "name": "Whiteface",
+   "place": "Wilmington, NY",
+   "lat": 44.3565,
+   "lon": -73.8607,
+   "baseFt": 1220,
+   "summitFt": 4650,
+   "ticketsUrl": "https://whiteface.com/tickets/lift-tickets/",
+   "conditions": {
+    "fetchedAt": "2026-12-31T20:11:38.216Z",
+    "data": {
+     "status": "Open",
+     "reportDate": "Dec 31",
+     "baseIn": [
+      20,
+      46
+     ],
+     "lifts": [
+      1,
+      11
+     ],
+     "trails": [
+      48,
+      97
+     ],
+     "snow24In": 0,
+     "snow7dIn": 33,
+     "surface": "Powder",
+     "source": {
+      "name": "OnTheSnow",
+      "url": "https://www.onthesnow.com/new-york/whiteface-mountain-resort/skireport"
+     }
+    }
+   },
+   "forecast": {
+    "fetchedAt": "2026-12-31T20:11:38.216Z",
+    "data": {
+     "days": [
+      {
+       "date": "2026-12-31",
+       "baseSnowIn": 0,
+       "summitSnowIn": 0,
+       "rainIn": null,
+       "highF": 29,
+       "lowF": 4,
+       "gustMph": 16
+      },
+      {
+       "date": "2027-01-01",
+       "baseSnowIn": 0,
+       "summitSnowIn": 0,
+       "rainIn": null,
+       "highF": 34,
+       "lowF": 10,
+       "gustMph": 12
+      },
+      {
+       "date": "2027-01-02",
+       "baseSnowIn": 0,
+       "summitSnowIn": 0,
+       "rainIn": null,
+       "highF": 26,
+       "lowF": 5,
+       "gustMph": 16
+      },
+      {
+       "date": "2027-01-03",
+       "baseSnowIn": 0,
+       "summitSnowIn": 0,
+       "rainIn": null,
+       "highF": 28,
+       "lowF": 5,
+       "gustMph": 16
+      },
+      {
+       "date": "2027-01-04",
+       "baseSnowIn": null,
+       "summitSnowIn": null,
+       "rainIn": null,
+       "highF": 29,
+       "lowF": 7,
+       "gustMph": 7
+      },
+      {
+       "date": "2027-01-05",
+       "baseSnowIn": null,
+       "summitSnowIn": null,
+       "rainIn": null,
+       "highF": 37,
+       "lowF": 13,
+       "gustMph": 7
+      },
+      {
+       "date": "2027-01-06",
+       "baseSnowIn": null,
+       "summitSnowIn": null,
+       "rainIn": null,
+       "highF": 41,
+       "lowF": 22,
+       "gustMph": 9
+      }
+     ],
+     "source": {
+      "name": "National Weather Service",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=44.3565&lon=-73.8607"
+     }
+    }
+   },
+   "alerts": {
+    "fetchedAt": "2026-12-31T20:11:38.216Z",
+    "data": {
+     "items": [],
+     "source": {
+      "name": "National Weather Service",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=44.3565&lon=-73.8607"
+     }
+    }
+   },
+   "tickets": {
+    "fetchedAt": "2026-12-31T20:11:38.216Z",
+    "data": {
+     "adult": {
+      "from": 20,
+      "to": 64,
+      "weekday": 144,
+      "weekend": 144
+     },
+     "ages": [
+      {
+       "from": 0,
+       "to": 6,
+       "weekday": 25,
+       "weekend": 25
+      },
+      {
+       "from": 7,
+       "to": 12,
+       "weekday": 99,
+       "weekend": 99
+      },
+      {
+       "from": 20,
+       "to": 64,
+       "weekday": 144,
+       "weekend": 144
+      },
+      {
+       "from": 65,
+       "to": 69,
+       "weekday": 114,
+       "weekend": 114
+      }
+     ],
+     "listed": "Nov 20, 2026",
+     "source": {
+      "name": "OnTheSnow",
+      "url": "https://www.onthesnow.com/new-york/whiteface-mountain-resort/lift-tickets"
+     },
+     "buyUrl": "https://whiteface.com/tickets/lift-tickets/"
+    }
+   },
+   "news": {
+    "fetchedAt": null,
+    "data": null,
+    "error": "Add SERPAPI_KEY (Reddit) or X_BEARER_TOKEN (X) to turn on the feed.",
+    "needsKey": true
+   },
+   "hotels": {
+    "fetchedAt": "2026-12-31T20:11:38.216Z",
+    "data": {
+     "chains": [
+      {
+       "id": "hyatt",
+       "name": "Hyatt",
+       "found": false,
+       "closest": null,
+       "avgPrice": null,
+       "pricedCount": 0,
+       "hotels": []
+      },
+      {
+       "id": "hilton",
+       "name": "Hilton",
+       "found": true,
+       "closest": {
+        "chain": "hilton",
+        "name": "Hampton Inn & Suites Lake Placid",
+        "brand": "Hampton by Hilton",
+        "lat": 44.28334,
+        "lon": -73.98061,
+        "miles": 7.8,
+        "price": null
+       },
+       "avgPrice": null,
+       "pricedCount": 0,
+       "hotels": [
+        {
+         "chain": "hilton",
+         "name": "Hampton Inn & Suites Lake Placid",
+         "brand": "Hampton by Hilton",
+         "lat": 44.28334,
+         "lon": -73.98061,
+         "miles": 7.8,
+         "price": null
+        },
+        {
+         "chain": "hilton",
+         "name": "Hotel Saranac",
+         "brand": "Curio Collection by Hilton",
+         "lat": 44.32693,
+         "lon": -74.13058,
+         "miles": 13.5,
+         "price": null
+        },
+        {
+         "chain": "hilton",
+         "name": "Hampton Inn & Suites",
+         "brand": "Hampton by Hilton",
+         "lat": 44.69634,
+         "lon": -73.50494,
+         "miles": 29.3,
+         "price": null
+        },
+        {
+         "chain": "hilton",
+         "name": "Hotel Champlain Burlington, Curio Collection by Hilton",
+         "brand": "Curio Collection by Hilton",
+         "lat": 44.47803,
+         "lon": -73.21814,
+         "miles": 32.8,
+         "price": null
+        },
+        {
+         "chain": "hilton",
+         "name": "DoubleTree by Hilton Burlington Vermont",
+         "brand": "DoubleTree by Hilton",
+         "lat": 44.47231,
+         "lon": -73.18633,
+         "miles": 34.2,
+         "price": null
+        },
+        {
+         "chain": "hilton",
+         "name": "Homewood Suites by Hilton",
+         "brand": "Homewood Suites by Hilton",
+         "lat": 44.46811,
+         "lon": -73.18214,
+         "miles": 34.4,
+         "price": null
+        }
+       ]
+      },
+      {
+       "id": "marriott",
+       "name": "Marriott",
+       "found": true,
+       "closest": {
+        "chain": "marriott",
+        "name": "Courtyard by Marriott",
+        "brand": "Courtyard by Marriott",
+        "lat": 44.27102,
+        "lon": -73.97792,
+        "miles": 8.3,
+        "price": null
+       },
+       "avgPrice": null,
+       "pricedCount": 0,
+       "hotels": [
+        {
+         "chain": "marriott",
+         "name": "Courtyard by Marriott",
+         "brand": "Courtyard by Marriott",
+         "lat": 44.27102,
+         "lon": -73.97792,
+         "miles": 8.3,
+         "price": null
+        },
+        {
+         "chain": "marriott",
+         "name": "Fairfield by Marriott Inn & Suites Plattsburgh",
+         "brand": "Fairfield Inn",
+         "lat": 44.69569,
+         "lon": -73.50433,
+         "miles": 29.3,
+         "price": null
+        },
+        {
+         "chain": "marriott",
+         "name": "The Harborvale, Autograph Collection",
+         "lat": 44.47895,
+         "lon": -73.21841,
+         "miles": 32.8,
+         "price": null
+        },
+        {
+         "chain": "marriott",
+         "name": "Sheraton Burlington Hotel",
+         "lat": 44.47174,
+         "lon": -73.1884,
+         "miles": 34.1,
+         "price": null
+        },
+        {
+         "chain": "marriott",
+         "name": "Delta Hotels by Marriott Burlington",
+         "lat": 44.45247,
+         "lon": -73.18085,
+         "miles": 34.2,
+         "price": null
+        },
+        {
+         "chain": "marriott",
+         "name": "Delta Hotels",
+         "brand": "Delta Hotels",
+         "lat": 44.46819,
+         "lon": -73.17929,
+         "miles": 34.5,
+         "price": null
+        }
+       ]
+      },
+      {
+       "id": "ihg",
+       "name": "IHG",
+       "found": true,
+       "closest": {
+        "chain": "ihg",
+        "name": "voco Saranac Lake NY - Waterfront",
+        "brand": "voco",
+        "lat": 44.32193,
+        "lon": -74.12375,
+        "miles": 13.2,
+        "price": null
+       },
+       "avgPrice": null,
+       "pricedCount": 0,
+       "hotels": [
+        {
+         "chain": "ihg",
+         "name": "voco Saranac Lake NY - Waterfront",
+         "brand": "voco",
+         "lat": 44.32193,
+         "lon": -74.12375,
+         "miles": 13.2,
+         "price": null
+        },
+        {
+         "chain": "ihg",
+         "name": "Holiday Inn Express South Burlington",
+         "brand": "Holiday Inn Express",
+         "lat": 44.4247,
+         "lon": -73.21037,
+         "miles": 32.5,
+         "price": null
+        },
+        {
+         "chain": "ihg",
+         "name": "Holiday Inn Express South Burlington - Downtown by IHG",
+         "brand": "Holiday Inn",
+         "lat": 44.46672,
+         "lon": -73.17315,
+         "miles": 34.8,
+         "price": null
+        },
+        {
+         "chain": "ihg",
+         "name": "Holiday Inn Express & Suites Malone",
+         "brand": "Holiday Inn Express",
+         "lat": 44.84888,
+         "lon": -74.31634,
+         "miles": 40.7,
+         "price": null
+        }
+       ]
+      }
+     ],
+     "radiusMi": 45,
+     "prices": null,
+     "source": {
+      "name": "Overture Maps",
+      "url": "https://overturemaps.org/"
+     }
+    },
+    "keys": ""
+   }
+  },
+  {
+   "id": "gore",
+   "name": "Gore",
+   "place": "North Creek, NY",
+   "lat": 43.6729,
+   "lon": -74.0063,
+   "baseFt": 998,
+   "summitFt": 3600,
+   "ticketsUrl": "https://goremountain.com/tickets-passes/winter-lift-tickets/",
+   "conditions": {
+    "fetchedAt": "2026-12-31T20:11:38.216Z",
+    "data": {
+     "status": "Open",
+     "reportDate": "Dec 30",
+     "baseIn": [
+      6,
+      12
+     ],
+     "lifts": [
+      8,
+      14
+     ],
+     "trails": [
+      20,
+      108
+     ],
+     "snow24In": 3,
+     "snow7dIn": 14,
+     "surface": "Packed Powder",
+     "source": {
+      "name": "OnTheSnow",
+      "url": "https://www.onthesnow.com/new-york/gore-mountain/skireport"
+     }
+    }
+   },
+   "forecast": {
+    "fetchedAt": "2026-12-31T20:11:38.216Z",
+    "data": {
+     "days": [
+      {
+       "date": "2026-12-31",
+       "baseSnowIn": 0,
+       "summitSnowIn": 0,
+       "rainIn": null,
+       "highF": 30,
+       "lowF": 8,
+       "gustMph": 20
+      },
+      {
+       "date": "2027-01-01",
+       "baseSnowIn": 0,
+       "summitSnowIn": 0,
+       "rainIn": null,
+       "highF": 33,
+       "lowF": 16,
+       "gustMph": 8
+      },
+      {
+       "date": "2027-01-02",
+       "baseSnowIn": 0,
+       "summitSnowIn": 0,
+       "rainIn": null,
+       "highF": 29,
+       "lowF": 8,
+       "gustMph": 17
+      },
+      {
+       "date": "2027-01-03",
+       "baseSnowIn": 0,
+       "summitSnowIn": 0,
+       "rainIn": null,
+       "highF": 29,
+       "lowF": 9,
+       "gustMph": 16
+      },
+      {
+       "date": "2027-01-04",
+       "baseSnowIn": null,
+       "summitSnowIn": null,
+       "rainIn": null,
+       "highF": 29,
+       "lowF": 10,
+       "gustMph": 9
+      },
+      {
+       "date": "2027-01-05",
+       "baseSnowIn": null,
+       "summitSnowIn": null,
+       "rainIn": null,
+       "highF": 33,
+       "lowF": 16,
+       "gustMph": 8
+      },
+      {
+       "date": "2027-01-06",
+       "baseSnowIn": null,
+       "summitSnowIn": null,
+       "rainIn": null,
+       "highF": 37,
+       "lowF": 24,
+       "gustMph": 9
+      }
+     ],
+     "source": {
+      "name": "National Weather Service",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=43.6729&lon=-74.0063"
+     }
+    }
+   },
+   "alerts": {
+    "fetchedAt": "2026-12-31T20:11:38.216Z",
+    "data": {
+     "items": [],
+     "source": {
+      "name": "National Weather Service",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=43.6729&lon=-74.0063"
+     }
+    }
+   },
+   "tickets": {
+    "fetchedAt": "2026-12-31T20:11:38.216Z",
+    "data": {
+     "adult": {
+      "from": 20,
+      "to": 64,
+      "weekday": 101,
+      "weekend": 114
+     },
+     "ages": [
+      {
+       "from": 4,
+       "to": 6,
+       "weekday": 15,
+       "weekend": 15
+      },
+      {
+       "from": 13,
+       "to": 19,
+       "weekday": 82,
+       "weekend": 93
+      },
+      {
+       "from": 20,
+       "to": 64,
+       "weekday": 101,
+       "weekend": 114
+      },
+      {
+       "from": 65,
+       "to": 69,
+       "weekday": 82,
+       "weekend": 93
+      }
+     ],
+     "listed": "Dec 10, 2026",
+     "source": {
+      "name": "OnTheSnow",
+      "url": "https://www.onthesnow.com/new-york/gore-mountain/lift-tickets"
+     },
+     "buyUrl": "https://goremountain.com/tickets-passes/winter-lift-tickets/"
+    }
+   },
+   "news": {
+    "fetchedAt": null,
+    "data": null,
+    "error": "Add SERPAPI_KEY (Reddit) or X_BEARER_TOKEN (X) to turn on the feed.",
+    "needsKey": true
+   },
+   "hotels": {
+    "fetchedAt": "2026-12-31T20:11:38.216Z",
+    "data": {
+     "chains": [
+      {
+       "id": "hyatt",
+       "name": "Hyatt",
+       "found": false,
+       "closest": null,
+       "avgPrice": null,
+       "pricedCount": 0,
+       "hotels": []
+      },
+      {
+       "id": "hilton",
+       "name": "Hilton",
+       "found": true,
+       "closest": {
+        "chain": "hilton",
+        "name": "Hampton Inn and Suites Lake George",
+        "brand": "Hampton by Hilton",
+        "lat": 43.40951,
+        "lon": -73.71306,
+        "miles": 23.4,
+        "price": null
+       },
+       "avgPrice": null,
+       "pricedCount": 0,
+       "hotels": [
+        {
+         "chain": "hilton",
+         "name": "Hampton Inn and Suites Lake George",
+         "brand": "Hampton by Hilton",
+         "lat": 43.40951,
+         "lon": -73.71306,
+         "miles": 23.4,
+         "price": null
+        },
+        {
+         "chain": "hilton",
+         "name": "Spark by Hilton Lake George Outlets",
+         "brand": "Spark by Hilton",
+         "lat": 43.36665,
+         "lon": -73.6977,
+         "miles": 26.2,
+         "price": null
+        },
+        {
+         "chain": "hilton",
+         "name": "Home2 Suites by Hilton Queensbury Lake George",
+         "lat": 43.32758,
+         "lon": -73.68169,
+         "miles": 28.9,
+         "price": null
+        },
+        {
+         "chain": "hilton",
+         "name": "Hampton Inn Hiltontown",
+         "lat": 43.52842,
+         "lon": -73.24712,
+         "miles": 39.3,
+         "price": null
+        },
+        {
+         "chain": "hilton",
+         "name": "Hampton Inn & Suites Lake Placid",
+         "brand": "Hampton by Hilton",
+         "lat": 44.28334,
+         "lon": -73.98061,
+         "miles": 42.2,
+         "price": null
+        },
+        {
+         "chain": "hilton",
+         "name": "Hampton Inn & Suites",
+         "brand": "Hampton by Hilton",
+         "lat": 43.08317,
+         "lon": -73.78256,
+         "miles": 42.3,
+         "price": null
+        }
+       ]
+      },
+      {
+       "id": "marriott",
+       "name": "Marriott",
+       "found": true,
+       "closest": {
+        "chain": "marriott",
+        "name": "Courtyard by Marriott Lake George",
+        "brand": "Courtyard by Marriott",
+        "lat": 43.42732,
+        "lon": -73.71253,
+        "miles": 22.5,
+        "price": null
+       },
+       "avgPrice": null,
+       "pricedCount": 0,
+       "hotels": [
+        {
+         "chain": "marriott",
+         "name": "Courtyard by Marriott Lake George",
+         "brand": "Courtyard by Marriott",
+         "lat": 43.42732,
+         "lon": -73.71253,
+         "miles": 22.5,
+         "price": null
+        },
+        {
+         "chain": "marriott",
+         "name": "Courtyard by Marriott",
+         "brand": "Courtyard by Marriott",
+         "lat": 44.27102,
+         "lon": -73.97792,
+         "miles": 41.4,
+         "price": null
+        },
+        {
+         "chain": "marriott",
+         "name": "Courtyard By Marriott",
+         "brand": "Courtyard by Marriott",
+         "lat": 43.08899,
+         "lon": -73.778,
+         "miles": 41.9,
+         "price": null
+        },
+        {
+         "chain": "marriott",
+         "name": "AC Hotel Saratoga Springs",
+         "brand": "AC Hotel",
+         "lat": 43.07243,
+         "lon": -73.78682,
+         "miles": 42.9,
+         "price": null
+        },
+        {
+         "chain": "marriott",
+         "name": "Tribute Portfolio",
+         "brand": "Tribute Portfolio",
+         "lat": 43.06144,
+         "lon": -73.72849,
+         "miles": 44.5,
+         "price": null
+        }
+       ]
+      },
+      {
+       "id": "ihg",
+       "name": "IHG",
+       "found": true,
+       "closest": {
+        "chain": "ihg",
+        "name": "Holiday Inn Resort",
+        "brand": "Holiday Inn Express",
+        "lat": 43.41463,
+        "lon": -73.71365,
+        "miles": 23.1,
+        "price": null
+       },
+       "avgPrice": null,
+       "pricedCount": 0,
+       "hotels": [
+        {
+         "chain": "ihg",
+         "name": "Holiday Inn Resort",
+         "brand": "Holiday Inn Express",
+         "lat": 43.41463,
+         "lon": -73.71365,
+         "miles": 23.1,
+         "price": null
+        },
+        {
+         "chain": "ihg",
+         "name": "Holiday Inn Lake George",
+         "lat": 43.36624,
+         "lon": -73.70027,
+         "miles": 26.2,
+         "price": null
+        },
+        {
+         "chain": "ihg",
+         "name": "Holiday Inn Express & Suites Queensbury - Lake George Area By Ihg",
+         "lat": 43.29892,
+         "lon": -73.68078,
+         "miles": 30.6,
+         "price": null
+        },
+        {
+         "chain": "ihg",
+         "name": "Holiday Inn Saratoga Springs",
+         "brand": "Holiday Inn Express",
+         "lat": 43.07584,
+         "lon": -73.7859,
+         "miles": 42.7,
+         "price": null
+        }
+       ]
+      }
+     ],
+     "radiusMi": 45,
+     "prices": null,
+     "source": {
+      "name": "Overture Maps",
+      "url": "https://overturemaps.org/"
+     }
+    },
+    "keys": ""
+   }
+  },
+  {
+   "id": "belleayre",
+   "name": "Belleayre",
+   "place": "Highmount, NY",
+   "lat": 42.1412,
+   "lon": -74.5053,
+   "baseFt": 2025,
+   "summitFt": 3429,
+   "ticketsUrl": "https://www.belleayre.com/tickets/lift-tickets/",
+   "conditions": {
+    "fetchedAt": "2026-12-31T20:11:38.216Z",
+    "data": {
+     "status": "Open",
+     "reportDate": "Dec 31",
+     "baseIn": [
+      6,
+      24
+     ],
+     "lifts": [
+      6,
+      8
+     ],
+     "trails": [
+      22,
+      62
+     ],
+     "snow24In": 0,
+     "snow7dIn": 9,
+     "surface": "Packed Powder",
+     "source": {
+      "name": "OnTheSnow",
+      "url": "https://www.onthesnow.com/new-york/belleayre/skireport"
+     }
+    }
+   },
+   "forecast": {
+    "fetchedAt": "2026-12-31T20:11:38.216Z",
+    "data": {
+     "days": [
+      {
+       "date": "2026-12-31",
+       "baseSnowIn": 0,
+       "summitSnowIn": 0,
+       "rainIn": null,
+       "highF": 35,
+       "lowF": 15,
+       "gustMph": 15
+      },
+      {
+       "date": "2027-01-01",
+       "baseSnowIn": 0.1,
+       "summitSnowIn": 0.1,
+       "rainIn": null,
+       "highF": 40,
+       "lowF": 23,
+       "gustMph": 7
+      },
+      {
+       "date": "2027-01-02",
+       "baseSnowIn": 0.3,
+       "summitSnowIn": 0.3,
+       "rainIn": null,
+       "highF": 33,
+       "lowF": 13,
+       "gustMph": 15
+      },
+      {
+       "date": "2027-01-03",
+       "baseSnowIn": 0,
+       "summitSnowIn": 0,
+       "rainIn": null,
+       "highF": 33,
+       "lowF": 14,
+       "gustMph": 13
+      },
+      {
+       "date": "2027-01-04",
+       "baseSnowIn": null,
+       "summitSnowIn": null,
+       "rainIn": null,
+       "highF": 37,
+       "lowF": 16,
+       "gustMph": 6
+      },
+      {
+       "date": "2027-01-05",
+       "baseSnowIn": null,
+       "summitSnowIn": null,
+       "rainIn": null,
+       "highF": 39,
+       "lowF": 20,
+       "gustMph": 6
+      },
+      {
+       "date": "2027-01-06",
+       "baseSnowIn": null,
+       "summitSnowIn": null,
+       "rainIn": null,
+       "highF": 42,
+       "lowF": 28,
+       "gustMph": 7
+      }
+     ],
+     "source": {
+      "name": "National Weather Service",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=42.1412&lon=-74.5053"
+     }
+    }
+   },
+   "alerts": {
+    "fetchedAt": "2026-12-31T20:11:38.216Z",
+    "data": {
+     "items": [],
+     "source": {
+      "name": "National Weather Service",
+      "url": "https://forecast.weather.gov/MapClick.php?lat=42.1412&lon=-74.5053"
+     }
+    }
+   },
+   "tickets": {
+    "fetchedAt": "2026-12-31T20:11:38.216Z",
+    "data": {
+     "adult": {
+      "from": 20,
+      "to": 64,
+      "weekday": 76,
+      "weekend": null
+     },
+     "ages": [
+      {
+       "from": 7,
+       "to": 12,
+       "weekday": 52,
+       "weekend": null
+      },
+      {
+       "from": 13,
+       "to": 19,
+       "weekday": 61,
+       "weekend": null
+      },
+      {
+       "from": 20,
+       "to": 64,
+       "weekday": 76,
+       "weekend": null
+      },
+      {
+       "from": 65,
+       "to": 69,
+       "weekday": 61,
+       "weekend": null
+      }
+     ],
+     "listed": "Dec 1, 2026",
+     "source": {
+      "name": "OnTheSnow",
+      "url": "https://www.onthesnow.com/new-york/belleayre/lift-tickets"
+     },
+     "buyUrl": "https://www.belleayre.com/tickets/lift-tickets/"
+    }
+   },
+   "news": {
+    "fetchedAt": null,
+    "data": null,
+    "error": "Add SERPAPI_KEY (Reddit) or X_BEARER_TOKEN (X) to turn on the feed.",
+    "needsKey": true
+   },
+   "hotels": {
+    "fetchedAt": "2026-12-31T20:11:38.216Z",
+    "data": {
+     "chains": [
+      {
+       "id": "hyatt",
+       "name": "Hyatt",
+       "found": true,
+       "closest": {
+        "chain": "hyatt",
+        "name": "The Chatwal Lodge - The Unbound Collection by Hyatt",
+        "lat": 41.63746,
+        "lon": -74.83542,
+        "miles": 38.7,
+        "price": null
+       },
+       "avgPrice": null,
+       "pricedCount": 0,
+       "hotels": [
+        {
+         "chain": "hyatt",
+         "name": "The Chatwal Lodge - The Unbound Collection by Hyatt",
+         "lat": 41.63746,
+         "lon": -74.83542,
+         "miles": 38.7,
+         "price": null
+        }
+       ]
+      },
+      {
+       "id": "hilton",
+       "name": "Hilton",
+       "found": true,
+       "closest": {
+        "chain": "hilton",
+        "name": "Hampton Inn Kingston",
+        "brand": "Hampton by Hilton",
+        "lat": 41.96993,
+        "lon": -73.99039,
+        "miles": 28.9,
+        "price": null
+       },
+       "avgPrice": null,
+       "pricedCount": 0,
+       "hotels": [
+        {
+         "chain": "hilton",
+         "name": "Hampton Inn Kingston",
+         "brand": "Hampton by Hilton",
+         "lat": 41.96993,
+         "lon": -73.99039,
+         "miles": 28.9,
+         "price": null
+        },
+        {
+         "chain": "hilton",
+         "name": "Hampton Inn Monticello",
+         "brand": "Hampton by Hilton",
+         "lat": 41.66622,
+         "lon": -74.67207,
+         "miles": 33.9,
+         "price": null
+        },
+        {
+         "chain": "hilton",
+         "name": "Hampton Inn",
+         "brand": "Hampton by Hilton",
+         "lat": 41.74073,
+         "lon": -74.06704,
+         "miles": 35.7,
+         "price": null
+        },
+        {
+         "chain": "hilton",
+         "name": "Hampton Inn Oneonta",
+         "brand": "Hampton by Hilton",
+         "lat": 42.44356,
+         "lon": -75.08698,
+         "miles": 36.3,
+         "price": null
+        },
+        {
+         "chain": "hilton",
+         "name": "Spark by Hilton West Coxsackie",
+         "brand": "Spark by Hilton",
+         "lat": 42.38833,
+         "lon": -73.82937,
+         "miles": 38.5,
+         "price": null
+        },
+        {
+         "chain": "hilton",
+         "name": "DoubleTree by Hilton Poughkeepsie",
+         "brand": "DoubleTree by Hilton",
+         "lat": 41.70561,
+         "lon": -73.92861,
+         "miles": 42.2,
+         "price": null
+        }
+       ]
+      },
+      {
+       "id": "marriott",
+       "name": "Marriott",
+       "found": true,
+       "closest": {
+        "chain": "marriott",
+        "name": "Courtyard by Marriott",
+        "brand": "Courtyard by Marriott",
+        "lat": 41.96978,
+        "lon": -73.98627,
+        "miles": 29.1,
+        "price": null
+       },
+       "avgPrice": null,
+       "pricedCount": 0,
+       "hotels": [
+        {
+         "chain": "marriott",
+         "name": "Courtyard by Marriott",
+         "brand": "Courtyard by Marriott",
+         "lat": 41.96978,
+         "lon": -73.98627,
+         "miles": 29.1,
+         "price": null
+        },
+        {
+         "chain": "marriott",
+         "name": "Residence Inn by Marriott",
+         "brand": "Residence Inn by Marriott",
+         "lat": 41.9693,
+         "lon": -73.98407,
+         "miles": 29.3,
+         "price": null
+        },
+        {
+         "chain": "marriott",
+         "name": "Courtyard By Marriott",
+         "brand": "Courtyard by Marriott",
+         "lat": 42.44548,
+         "lon": -75.05106,
+         "miles": 34.9,
+         "price": null
+        },
+        {
+         "chain": "marriott",
+         "name": "The Wick Hotel",
+         "brand": "Tribute Portfolio",
+         "lat": 42.25323,
+         "lon": -73.79606,
+         "miles": 37.1,
+         "price": null
+        },
+        {
+         "chain": "marriott",
+         "name": "Inn at Bellefield / Hyde Park",
+         "brand": "Residence Inn by Marriott",
+         "lat": 41.74598,
+         "lon": -73.92965,
+         "miles": 40.3,
+         "price": null
+        },
+        {
+         "chain": "marriott",
+         "name": "City Express by Marriott Milford Cooperstown",
+         "brand": "City Express",
+         "lat": 42.63353,
+         "lon": -74.9632,
+         "miles": 41.3,
+         "price": null
+        }
+       ]
+      },
+      {
+       "id": "ihg",
+       "name": "IHG",
+       "found": true,
+       "closest": {
+        "chain": "ihg",
+        "name": "Holiday Inn Express & Suites Saugerties",
+        "brand": "Holiday Inn Express",
+        "lat": 42.08815,
+        "lon": -73.97515,
+        "miles": 27.4,
+        "price": null
+       },
+       "avgPrice": null,
+       "pricedCount": 0,
+       "hotels": [
+        {
+         "chain": "ihg",
+         "name": "Holiday Inn Express & Suites Saugerties",
+         "brand": "Holiday Inn Express",
+         "lat": 42.08815,
+         "lon": -73.97515,
+         "miles": 27.4,
+         "price": null
+        },
+        {
+         "chain": "ihg",
+         "name": "Holiday Inn Express and Suites Kingston Ulster",
+         "brand": "Holiday Inn Express",
+         "lat": 41.98618,
+         "lon": -73.98857,
+         "miles": 28.6,
+         "price": null
+        },
+        {
+         "chain": "ihg",
+         "name": "Holiday Inn Oneonta-Cooperstown Area",
+         "lat": 42.44656,
+         "lon": -75.02744,
+         "miles": 34,
+         "price": null
+        },
+        {
+         "chain": "ihg",
+         "name": "Holiday Inn Express Oneonta by IHG",
+         "brand": "Holiday Inn Express",
+         "lat": 42.44576,
+         "lon": -75.04754,
+         "miles": 34.8,
+         "price": null
+        },
+        {
+         "chain": "ihg",
+         "name": "Holiday Inn Express & Suites West Coxsackie",
+         "brand": "Holiday Inn Express",
+         "lat": 42.39482,
+         "lon": -73.82637,
+         "miles": 38.9,
+         "price": null
+        },
+        {
+         "chain": "ihg",
+         "name": "voco James Newbury Hudson Valley by IHG",
+         "brand": "voco hotels",
+         "lat": 42.35089,
+         "lon": -73.79546,
+         "miles": 39.1,
+         "price": null
+        }
+       ]
+      }
+     ],
+     "radiusMi": 45,
+     "prices": null,
+     "source": {
+      "name": "Overture Maps",
+      "url": "https://overturemaps.org/"
+     }
+    },
+    "keys": ""
+   }
+  }
+ ]
+}
