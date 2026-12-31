@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T20:14:39.560Z",
+ "generatedAt": "2026-12-31T20:15:11.191Z",
  "mountains": [
   {
    "id": "whiteface",
@@ -11,7 +11,7 @@
    "summitFt": 4650,
    "ticketsUrl": "https://whiteface.com/tickets/lift-tickets/",
    "conditions": {
-    "fetchedAt": "2026-12-31T20:11:38.216Z",
+    "fetchedAt": "2026-12-31T20:15:11.191Z",
     "data": {
      "status": "Open",
      "reportDate": "Dec 31",
@@ -24,7 +24,7 @@
       11
      ],
      "trails": [
-      48,
+      58,
       97
      ],
      "snow24In": 0,
@@ -37,7 +37,7 @@
     }
    },
    "forecast": {
-    "fetchedAt": "2026-12-31T20:11:38.216Z",
+    "fetchedAt": "2026-12-31T20:15:11.191Z",
     "data": {
      "days": [
       {
@@ -111,7 +111,7 @@
     }
    },
    "alerts": {
-    "fetchedAt": "2026-12-31T20:11:38.216Z",
+    "fetchedAt": "2026-12-31T20:15:11.191Z",
     "data": {
      "items": [],
      "source": {
@@ -121,7 +121,7 @@
     }
    },
    "tickets": {
-    "fetchedAt": "2026-12-31T20:11:38.216Z",
+    "fetchedAt": "2026-12-31T20:15:11.191Z",
     "data": {
      "adult": {
       "from": 20,
@@ -398,7 +398,7 @@
    "summitFt": 3600,
    "ticketsUrl": "https://goremountain.com/tickets-passes/winter-lift-tickets/",
    "conditions": {
-    "fetchedAt": "2026-12-31T20:11:38.216Z",
+    "fetchedAt": "2026-12-31T20:15:11.191Z",
     "data": {
      "status": "Open",
      "reportDate": "Dec 30",
@@ -424,7 +424,7 @@
     }
    },
    "forecast": {
-    "fetchedAt": "2026-12-31T20:11:38.216Z",
+    "fetchedAt": "2026-12-31T20:15:11.191Z",
     "data": {
      "days": [
       {
@@ -498,7 +498,7 @@
     }
    },
    "alerts": {
-    "fetchedAt": "2026-12-31T20:11:38.216Z",
+    "fetchedAt": "2026-12-31T20:15:11.191Z",
     "data": {
      "items": [],
      "source": {
@@ -508,7 +508,7 @@
     }
    },
    "tickets": {
-    "fetchedAt": "2026-12-31T20:11:38.216Z",
+    "fetchedAt": "2026-12-31T20:15:11.191Z",
     "data": {
      "adult": {
       "from": 20,
@@ -775,7 +775,7 @@
    "summitFt": 3429,
    "ticketsUrl": "https://www.belleayre.com/tickets/lift-tickets/",
    "conditions": {
-    "fetchedAt": "2026-12-31T20:11:38.216Z",
+    "fetchedAt": "2026-12-31T20:15:11.191Z",
     "data": {
      "status": "Open",
      "reportDate": "Dec 31",
@@ -801,7 +801,7 @@
     }
    },
    "forecast": {
-    "fetchedAt": "2026-12-31T20:11:38.216Z",
+    "fetchedAt": "2026-12-31T20:15:11.191Z",
     "data": {
      "days": [
       {
@@ -875,7 +875,7 @@
     }
    },
    "alerts": {
-    "fetchedAt": "2026-12-31T20:11:38.216Z",
+    "fetchedAt": "2026-12-31T20:15:11.191Z",
     "data": {
      "items": [],
      "source": {
@@ -885,7 +885,7 @@
     }
    },
    "tickets": {
-    "fetchedAt": "2026-12-31T20:11:38.216Z",
+    "fetchedAt": "2026-12-31T20:15:11.191Z",
     "data": {
      "adult": {
       "from": 20,
