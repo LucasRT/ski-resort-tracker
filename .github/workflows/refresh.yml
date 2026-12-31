@@ -30,7 +30,7 @@ jobs:
           node-version: 22
       - run: npm test
       - name: Collect data
-        run: npm run collect
+        run: npm run collect -- ${{ github.event_name == 'workflow_dispatch' && '--force' || '' }}
         env:
           SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
           X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}

@@ -1,6 +1,6 @@
 // Refreshes site/data/latest.json. A source that fails keeps its last good data.
 //   node scripts/collect.mjs           refresh what is out of date
-//   node scripts/collect.mjs --force   refresh everything (uses SerpApi searches)
+//   node scripts/collect.mjs --force   refresh all free sources now, and paid ones if out of date
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import * as src from './lib/sources.mjs';
 
@@ -30,7 +30,7 @@ for (const m of mountains) {
     const last = old[part];
     const usesKeys = part === 'hotels' || part === 'news';
     const fresh = last?.fetchedAt && !last.error && Date.now() - Date.parse(last.fetchedAt) < maxAge && (!usesKeys || last.keys === keys);
-    if (fresh && !force) { entry[part] = last; successes++; continue; }
+    if (fresh && !(force && !usesKeys)) { entry[part] = last; successes++; continue; }
     try {
       entry[part] = { fetchedAt: now, data: await src[part](m, env), ...(usesKeys && { keys }) };
       successes++;
