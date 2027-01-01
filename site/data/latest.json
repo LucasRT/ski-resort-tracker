@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T01:56:00.863Z",
+ "generatedAt": "2027-01-01T03:07:47.009Z",
  "mountains": [
   {
    "id": "whiteface",
@@ -11,7 +11,7 @@
    "summitFt": 4650,
    "ticketsUrl": "https://whiteface.com/tickets/lift-tickets/",
    "conditions": {
-    "fetchedAt": "2027-01-01T01:56:00.863Z",
+    "fetchedAt": "2027-01-01T03:07:47.009Z",
     "data": {
      "status": "Closed",
      "reportDate": "Dec 31",
@@ -37,7 +37,7 @@
     }
    },
    "forecast": {
-    "fetchedAt": "2027-01-01T01:56:00.863Z",
+    "fetchedAt": "2027-01-01T03:07:47.009Z",
     "data": {
      "days": [
       {
@@ -52,20 +52,20 @@
       {
        "date": "2027-01-01",
        "baseSnowIn": 0,
-       "summitSnowIn": 0,
+       "summitSnowIn": 0.1,
        "rainIn": 0,
        "highF": 29,
        "lowF": 12,
-       "gustMph": 11
+       "gustMph": 12
       },
       {
        "date": "2027-01-02",
        "baseSnowIn": 0,
        "summitSnowIn": 0,
        "rainIn": 0,
-       "highF": 30,
+       "highF": 25,
        "lowF": 2,
-       "gustMph": 14
+       "gustMph": 13
       },
       {
        "date": "2027-01-03",
@@ -111,7 +111,7 @@
     }
    },
    "alerts": {
-    "fetchedAt": "2027-01-01T01:56:00.863Z",
+    "fetchedAt": "2027-01-01T03:07:47.009Z",
     "data": {
      "items": [],
      "source": {
@@ -121,7 +121,7 @@
     }
    },
    "tickets": {
-    "fetchedAt": "2026-12-31T20:15:11.191Z",
+    "fetchedAt": "2027-01-01T03:07:47.009Z",
     "data": {
      "adult": {
       "from": 20,
@@ -398,7 +398,7 @@
    "summitFt": 3600,
    "ticketsUrl": "https://goremountain.com/tickets-passes/winter-lift-tickets/",
    "conditions": {
-    "fetchedAt": "2027-01-01T01:56:00.863Z",
+    "fetchedAt": "2027-01-01T03:07:47.009Z",
     "data": {
      "status": "Closed",
      "reportDate": "Dec 31",
@@ -424,7 +424,7 @@
     }
    },
    "forecast": {
-    "fetchedAt": "2027-01-01T01:56:00.863Z",
+    "fetchedAt": "2027-01-01T03:07:47.009Z",
     "data": {
      "days": [
       {
@@ -441,18 +441,18 @@
        "baseSnowIn": 0,
        "summitSnowIn": 0,
        "rainIn": 0,
-       "highF": 33,
-       "lowF": 14,
-       "gustMph": 11
+       "highF": 30,
+       "lowF": 13,
+       "gustMph": 13
       },
       {
        "date": "2027-01-02",
-       "baseSnowIn": 0,
-       "summitSnowIn": 0,
+       "baseSnowIn": 0.1,
+       "summitSnowIn": 0.1,
        "rainIn": 0,
-       "highF": 34,
+       "highF": 30,
        "lowF": 12,
-       "gustMph": 13
+       "gustMph": 12
       },
       {
        "date": "2027-01-03",
@@ -498,7 +498,7 @@
     }
    },
    "alerts": {
-    "fetchedAt": "2027-01-01T01:56:00.863Z",
+    "fetchedAt": "2027-01-01T03:07:47.009Z",
     "data": {
      "items": [],
      "source": {
@@ -508,7 +508,7 @@
     }
    },
    "tickets": {
-    "fetchedAt": "2026-12-31T20:15:11.191Z",
+    "fetchedAt": "2027-01-01T03:07:47.009Z",
     "data": {
      "adult": {
       "from": 20,
@@ -775,7 +775,7 @@
    "summitFt": 3429,
    "ticketsUrl": "https://www.belleayre.com/tickets/lift-tickets/",
    "conditions": {
-    "fetchedAt": "2027-01-01T01:56:00.863Z",
+    "fetchedAt": "2027-01-01T03:07:47.009Z",
     "data": {
      "status": "Closed",
      "reportDate": "Dec 31",
@@ -801,7 +801,7 @@
     }
    },
    "forecast": {
-    "fetchedAt": "2027-01-01T01:56:00.863Z",
+    "fetchedAt": "2027-01-01T03:07:47.009Z",
     "data": {
      "days": [
       {
@@ -819,17 +819,17 @@
        "summitSnowIn": 0,
        "rainIn": 0,
        "highF": 33,
-       "lowF": 20,
-       "gustMph": 11
+       "lowF": 19,
+       "gustMph": 12
       },
       {
        "date": "2027-01-02",
-       "baseSnowIn": 0,
-       "summitSnowIn": 0,
+       "baseSnowIn": 0.5,
+       "summitSnowIn": 0.7,
        "rainIn": 0,
-       "highF": 33,
+       "highF": 30,
        "lowF": 17,
-       "gustMph": 19
+       "gustMph": 20
       },
       {
        "date": "2027-01-03",
@@ -875,7 +875,7 @@
     }
    },
    "alerts": {
-    "fetchedAt": "2027-01-01T01:56:00.863Z",
+    "fetchedAt": "2027-01-01T03:07:47.009Z",
     "data": {
      "items": [],
      "source": {
@@ -885,7 +885,7 @@
     }
    },
    "tickets": {
-    "fetchedAt": "2026-12-31T20:15:11.191Z",
+    "fetchedAt": "2027-01-01T03:07:47.009Z",
     "data": {
      "adult": {
       "from": 20,
