@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T10:29:57.226Z",
+ "generatedAt": "2027-01-02T18:29:00.789Z",
  "mountains": [
   {
    "id": "whiteface",
@@ -11,7 +11,7 @@
    "summitFt": 4650,
    "ticketsUrl": "https://whiteface.com/tickets/lift-tickets/",
    "conditions": {
-    "fetchedAt": "2027-01-02T10:29:57.226Z",
+    "fetchedAt": "2027-01-02T18:29:00.789Z",
     "data": {
      "status": "Open",
      "reportDate": "Jan 1",
@@ -37,7 +37,7 @@
     }
    },
    "forecast": {
-    "fetchedAt": "2027-01-02T10:29:57.226Z",
+    "fetchedAt": "2027-01-02T18:29:00.789Z",
     "data": {
      "days": [
       {
@@ -45,18 +45,18 @@
        "baseSnowIn": 0,
        "summitSnowIn": 0,
        "rainIn": 0,
-       "highF": 25,
-       "lowF": 6,
-       "gustMph": 20
+       "highF": 27,
+       "lowF": 4,
+       "gustMph": 23
       },
       {
        "date": "2027-01-03",
        "baseSnowIn": 0,
        "summitSnowIn": 0,
        "rainIn": 0,
-       "highF": 25,
+       "highF": 27,
        "lowF": 6,
-       "gustMph": 17
+       "gustMph": 19
       },
       {
        "date": "2027-01-04",
@@ -64,16 +64,16 @@
        "summitSnowIn": 0,
        "rainIn": 0,
        "highF": 36,
-       "lowF": 6,
-       "gustMph": 5
+       "lowF": 7,
+       "gustMph": 9
       },
       {
        "date": "2027-01-05",
        "baseSnowIn": 0,
        "summitSnowIn": 0,
        "rainIn": 0,
-       "highF": 43,
-       "lowF": 13,
+       "highF": 40,
+       "lowF": 10,
        "gustMph": 4
       },
       {
@@ -81,27 +81,27 @@
        "baseSnowIn": 0,
        "summitSnowIn": 0,
        "rainIn": 0,
-       "highF": 46,
-       "lowF": 17,
-       "gustMph": 7
+       "highF": 42,
+       "lowF": 14,
+       "gustMph": 4
       },
       {
        "date": "2027-01-07",
        "baseSnowIn": 0,
        "summitSnowIn": 0,
        "rainIn": 0,
-       "highF": 43,
-       "lowF": 18,
-       "gustMph": 10
+       "highF": 45,
+       "lowF": 19,
+       "gustMph": 4
       },
       {
        "date": "2027-01-08",
        "baseSnowIn": 0,
        "summitSnowIn": 0,
-       "rainIn": 0,
-       "highF": 38,
-       "lowF": 24,
-       "gustMph": 7
+       "rainIn": 0.1,
+       "highF": 43,
+       "lowF": 26,
+       "gustMph": 18
       }
      ],
      "source": {
@@ -111,7 +111,7 @@
     }
    },
    "alerts": {
-    "fetchedAt": "2027-01-02T10:29:57.226Z",
+    "fetchedAt": "2027-01-02T18:29:00.789Z",
     "data": {
      "items": [],
      "source": {
@@ -398,7 +398,7 @@
    "summitFt": 3600,
    "ticketsUrl": "https://goremountain.com/tickets-passes/winter-lift-tickets/",
    "conditions": {
-    "fetchedAt": "2027-01-02T10:29:57.226Z",
+    "fetchedAt": "2027-01-02T18:29:00.789Z",
     "data": {
      "status": "Open",
      "reportDate": "Jan 1",
@@ -424,7 +424,7 @@
     }
    },
    "forecast": {
-    "fetchedAt": "2027-01-02T10:29:57.226Z",
+    "fetchedAt": "2027-01-02T18:29:00.789Z",
     "data": {
      "days": [
       {
@@ -432,63 +432,63 @@
        "baseSnowIn": 0,
        "summitSnowIn": 0,
        "rainIn": 0,
-       "highF": 29,
-       "lowF": 9,
-       "gustMph": 21
+       "highF": 30,
+       "lowF": 8,
+       "gustMph": 20
       },
       {
        "date": "2027-01-03",
        "baseSnowIn": 0,
        "summitSnowIn": 0,
        "rainIn": 0,
-       "highF": 30,
-       "lowF": 9,
-       "gustMph": 19
+       "highF": 33,
+       "lowF": 10,
+       "gustMph": 18
       },
       {
        "date": "2027-01-04",
        "baseSnowIn": 0,
        "summitSnowIn": 0,
        "rainIn": 0,
-       "highF": 40,
+       "highF": 41,
        "lowF": 14,
-       "gustMph": 4
+       "gustMph": 8
       },
       {
        "date": "2027-01-05",
        "baseSnowIn": 0,
        "summitSnowIn": 0,
        "rainIn": 0,
-       "highF": 43,
-       "lowF": 19,
-       "gustMph": 4
+       "highF": 41,
+       "lowF": 17,
+       "gustMph": 3
       },
       {
        "date": "2027-01-06",
        "baseSnowIn": 0,
        "summitSnowIn": 0,
        "rainIn": 0,
-       "highF": 44,
-       "lowF": 21,
-       "gustMph": 5
+       "highF": 42,
+       "lowF": 19,
+       "gustMph": 3
       },
       {
        "date": "2027-01-07",
        "baseSnowIn": 0,
        "summitSnowIn": 0,
        "rainIn": 0,
-       "highF": 42,
+       "highF": 40,
        "lowF": 22,
-       "gustMph": 10
+       "gustMph": 4
       },
       {
        "date": "2027-01-08",
        "baseSnowIn": 0,
        "summitSnowIn": 0,
        "rainIn": 0,
-       "highF": 42,
-       "lowF": 25,
-       "gustMph": 3
+       "highF": 39,
+       "lowF": 27,
+       "gustMph": 9
       }
      ],
      "source": {
@@ -498,7 +498,7 @@
     }
    },
    "alerts": {
-    "fetchedAt": "2027-01-02T10:29:57.226Z",
+    "fetchedAt": "2027-01-02T18:29:00.789Z",
     "data": {
      "items": [],
      "source": {
@@ -775,10 +775,10 @@
    "summitFt": 3429,
    "ticketsUrl": "https://www.belleayre.com/tickets/lift-tickets/",
    "conditions": {
-    "fetchedAt": "2027-01-02T10:29:57.226Z",
+    "fetchedAt": "2027-01-02T18:29:00.789Z",
     "data": {
      "status": "Open",
-     "reportDate": "Jan 1",
+     "reportDate": "Jan 02",
      "baseIn": [
       6,
       24
@@ -788,7 +788,7 @@
       8
      ],
      "trails": [
-      24,
+      31,
       62
      ],
      "snow24In": 0,
@@ -801,7 +801,7 @@
     }
    },
    "forecast": {
-    "fetchedAt": "2027-01-02T10:29:57.226Z",
+    "fetchedAt": "2027-01-02T18:29:00.789Z",
     "data": {
      "days": [
       {
@@ -809,7 +809,7 @@
        "baseSnowIn": 0,
        "summitSnowIn": 0,
        "rainIn": 0,
-       "highF": 28,
+       "highF": 29,
        "lowF": 14,
        "gustMph": 24
       },
@@ -819,7 +819,7 @@
        "summitSnowIn": 0,
        "rainIn": 0,
        "highF": 30,
-       "lowF": 9,
+       "lowF": 8,
        "gustMph": 24
       },
       {
@@ -828,44 +828,44 @@
        "summitSnowIn": 0,
        "rainIn": 0,
        "highF": 40,
-       "lowF": 16,
-       "gustMph": 5
+       "lowF": 15,
+       "gustMph": 8
       },
       {
        "date": "2027-01-05",
        "baseSnowIn": 0,
        "summitSnowIn": 0,
        "rainIn": 0,
-       "highF": 44,
-       "lowF": 25,
-       "gustMph": 4
+       "highF": 43,
+       "lowF": 26,
+       "gustMph": 3
       },
       {
        "date": "2027-01-06",
        "baseSnowIn": 0,
        "summitSnowIn": 0,
        "rainIn": 0,
-       "highF": 45,
-       "lowF": 28,
-       "gustMph": 5
+       "highF": 43,
+       "lowF": 26,
+       "gustMph": 3
       },
       {
        "date": "2027-01-07",
        "baseSnowIn": 0,
        "summitSnowIn": 0,
        "rainIn": 0,
-       "highF": 42,
-       "lowF": 27,
-       "gustMph": 9
+       "highF": 41,
+       "lowF": 29,
+       "gustMph": 8
       },
       {
        "date": "2027-01-08",
        "baseSnowIn": 0,
        "summitSnowIn": 0,
-       "rainIn": 0.1,
-       "highF": 43,
+       "rainIn": 0,
+       "highF": 44,
        "lowF": 32,
-       "gustMph": 4
+       "gustMph": 11
       }
      ],
      "source": {
@@ -875,7 +875,7 @@
     }
    },
    "alerts": {
-    "fetchedAt": "2027-01-02T10:29:57.226Z",
+    "fetchedAt": "2027-01-02T18:29:00.789Z",
     "data": {
      "items": [],
      "source": {
